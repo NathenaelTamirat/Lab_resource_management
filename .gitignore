@@ -38,3 +38,6 @@ technicalDocumentation.md
 
 # Ignore Kamal secrets
 /.kamal/secrets
+
+# macOS
+.DS_Store
